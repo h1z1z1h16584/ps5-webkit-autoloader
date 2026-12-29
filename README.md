@@ -7,9 +7,7 @@
 
 <p align="center">
     <b>Other Autoloaders:</b><br>
-    <a href="https://github.com/h1z1z1h16584/ps5-y2jb-autoloader">Y2JB</a> |
-    <a href="https://github.com/itsPLK/ps5-bdjb-autoloader">BD-JB</a> |
-    <a href="https://github.com/itsPLK/ps5-lua-autoloader">Lua</a>
+    <a href="https://github.com/h1z1z1h16584/ps5-y2jb-autoloader">Y2JB</a>
 </p>
 
 ## Why WebKit Autoloader?
@@ -20,7 +18,7 @@ This autoloader does it differently:
 
 - **Fully offline, no third-party DNS.** After a one-time install from your PC, everything is served straight from your PS5. There's nothing external to go down or change behind your back.
 - **One-time setup, then a homescreen shortcut.** Once it's installed, you don't need a PC or the internet — just launch "WebKit Autoloader" from the homescreen and you're done.
-- **Payloads loaded the way you already know.** After the exploit chain runs, your payloads are sent just like in [Y2JB](https://github.com/h1z1z1h16584/ps5-y2jb-autoloader) / [BD-JB](https://github.com/itsPLK/ps5-bdjb-autoloader) / [Lua](https://github.com/itsPLK/ps5-lua-autoloader) autoloaders — via **Payload Manager**, or a custom `autoload.txt`.
+- **Payloads loaded the way you already know.** After the exploit chain runs, your payloads are sent just like in [Y2JB](https://github.com/h1z1z1h16584/ps5-y2jb-autoloader) autoloader — via **Payload Manager**, or a custom `autoload.txt`.
 
 
 ## Setup Instructions
@@ -34,14 +32,6 @@ There are two ways to set up the autoloader, depending on whether you're already
 3. The installer opens the browser to cache the autoloader page, creates the **WebKit Autoloader** app on the homescreen, and exits.
 4. **Reboot once**, then launch **WebKit Autoloader** from the homescreen.
 
-### Not jailbroken yet
-
-If you aren't jailbroken yet, you'll need to host the exploit locally on your PC for the initial setup:
-
-1. Download `webkit-autoloader-host.py` (or the `.exe`) from the [Releases](https://github.com/itsPLK/ps5-webkit-autoloader/releases) and run it on a PC on your network.
-2. On your PS5, set your network's DNS server to your PC's IP address.
-3. Open the **User's Guide** from Settings to run the installer, which adds the **WebKit Autoloader** app to your homescreen.
-4. **Reboot once**, then launch **WebKit Autoloader** from the homescreen.
 
 ## How to Use
 
